@@ -166,3 +166,7 @@ Seven-day aggregated metrics missed the **300 ms p95 target** on the reference s
 ## Further reading
 
 [Beginner guide](docs/getting-started.md) · [Guide français](docs/debuter.md) · [Demo and expected output](docs/demo.md) · [Access and roles](docs/access.md) · [Optional diagnosis](docs/diagnosis.md) · [MQTT setup](docs/mqtt.md) · [Case study](docs/case-study.md) · [Language/help decision](docs/adr/0027-bilingual-help.md)
+
+## License
+
+IPHI is released under the [MIT License](LICENSE).
